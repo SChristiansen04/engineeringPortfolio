@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Engineering portfolio focused on biomechanics, medical devices, and mechanical design.">
+  <title>Engineering Portfolio | Syd</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Home"><span class="mark">S.</span><span>ENGINEERING PORTFOLIO</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav id="nav">
+        <a href="#work">Selected work</a>
+        <a href="#approach">Approach</a>
+        <a href="#toolbox">Toolbox</a>
+        <a class="nav-contact" href="#contact">Get in touch <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> BIOMEDICAL ENGINEERING · UBC · CLASS OF 2027</p>
+          <h1>Engineering at the intersection of <em>people, movement</em> & technology.</h1>
+          <p class="hero-intro">I'm a Biomedical Engineering student interested in biomechanics, medical devices, and mechanical product development. I enjoy turning complex problems into things we can design, build, test, and understand.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#work">Explore my work <span>↓</span></a>
+            <a class="text-link" href="#contact">Let's connect <span>↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <div><span class="meta-label">BASED IN</span><strong>Vancouver, BC</strong></div>
+            <div><span class="meta-label">FOCUS</span><strong>Biomechanics · Design · Devices</strong></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Abstract engineering-inspired illustration">
+          <div class="art-topline"><span>FIG. 01 / SYSTEMS IN MOTION</span><span>49°N · 123°W</span></div>
+          <div class="orb orb-one"></div><div class="orb orb-two"></div>
+          <svg class="hero-drawing" viewBox="0 0 560 520" role="img" aria-label="Abstract line drawing of a mechanical and biological system">
+            <defs><linearGradient id="fade" x1="0" x2="1"><stop stop-color="#d5e7df"/><stop offset="1" stop-color="#91b7aa"/></linearGradient></defs>
+            <circle cx="280" cy="260" r="190" fill="none" stroke="#8ca99e" stroke-width="1"/>
+            <circle cx="280" cy="260" r="148" fill="none" stroke="#8ca99e" stroke-width="1" stroke-dasharray="3 8"/>
+            <path d="M112 330 C165 295 177 185 245 165 C312 145 350 220 414 187" fill="none" stroke="#173e36" stroke-width="7" stroke-linecap="round"/>
+            <path d="M155 360 C220 330 240 265 278 250 C325 230 365 278 405 315" fill="none" stroke="#c17b59" stroke-width="5" stroke-linecap="round"/>
+            <path d="M245 165 L278 250 L405 315" fill="none" stroke="#173e36" stroke-width="2"/>
+            <circle cx="245" cy="165" r="13" fill="#f4f1e9" stroke="#173e36" stroke-width="4"/>
+            <circle cx="278" cy="250" r="17" fill="#d6a17f" stroke="#173e36" stroke-width="4"/>
+            <circle cx="405" cy="315" r="11" fill="#f4f1e9" stroke="#173e36" stroke-width="4"/>
+            <path d="M90 260 H470 M280 55 V465" stroke="#8ca99e" stroke-width="1" stroke-dasharray="2 7"/>
+            <path d="M95 115 L145 115 L145 145 M420 390 L465 390 L465 360" fill="none" stroke="#173e36" stroke-width="1.5"/>
+            <text x="78" y="103" fill="#45665c" font-size="10" font-family="monospace">INPUT</text>
+            <text x="420" y="408" fill="#45665c" font-size="10" font-family="monospace">RESPONSE</text>
+            <text x="280" y="495" text-anchor="middle" fill="#45665c" font-size="10" font-family="monospace">DESIGN / TEST / ITERATE</text>
+          </svg>
+          <div class="art-caption"><span>01 — 03</span><span>HUMAN-CENTRED ENGINEERING</span></div>
+        </div>
+        <div class="scroll-note">SCROLL TO EXPLORE <span>↓</span></div>
+      </section>
+
+      <section class="intro-strip">
+        <p>CURIOUS BY DESIGN.</p><p>GROUNDED IN ENGINEERING.</p><p>BUILT AROUND PEOPLE.</p>
+      </section>
+
+      <section class="section work-section" id="work">
+        <div class="section-heading">
+          <div><p class="eyebrow">01 / SELECTED WORK</p><h2>Projects with a purpose.</h2></div>
+          <p class="section-note">A selection of academic and design-team work spanning wearable technology, mechanical design, and computational biomechanics.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter active" data-filter="all">All projects <span>04</span></button>
+          <button class="filter" data-filter="biomechanics">Biomechanics</button>
+          <button class="filter" data-filter="devices">Medical devices</button>
+          <button class="filter" data-filter="design">Mechanical design</button>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <article class="project-card project-featured" data-category="devices biomechanics">
+            <a class="project-visual visual-ultrasound" href="#project-capstone" aria-label="View Achilles wearable project">
+              <div class="visual-label">CAPSTONE PROJECT <span>2026—27</span></div>
+              <div class="ultrasound-device"><div class="device-screen"><div class="wave wave-a"></div><div class="wave wave-b"></div><div class="wave wave-c"></div></div><div class="device-band"></div></div>
+              <span class="visual-index">01</span>
+            </a>
+            <div class="project-info"><div class="project-tags"><span>WEARABLE TECHNOLOGY</span><span>ULTRASOUND</span></div><h3>Ultrasonic Wearable for Monitoring Achilles Tendon Health</h3><p>Developing a wearable ultrasound system to monitor Achilles tendon behaviour during movement.</p><a class="arrow-link" href="#project-capstone">Explore project <span>↗</span></a></div>
+          </article>
+
+          <article class="project-card" data-category="design devices">
+            <a class="project-visual visual-chair" href="#project-chair" aria-label="View adaptive chair project">
+              <div class="visual-label">TU DELFT <span>2025</span></div>
+              <div class="chair-drawing"><div class="chair-back"></div><div class="chair-seat"></div><div class="chair-leg"></div><div class="chair-foot"></div><div class="chair-grid"></div></div>
+              <span class="visual-index">02</span>
+            </a>
+            <div class="project-info"><div class="project-tags"><span>HUMAN-CENTRED DESIGN</span><span>PROTOTYPING</span></div><h3>Adaptive Pressure-Redistributing Chair</h3><p>Exploring an adaptive seating concept designed around pressure redistribution and user comfort.</p><a class="arrow-link" href="#project-chair">Explore project <span>↗</span></a></div>
+          </article>
+
+          <article class="project-card" data-category="design">
+            <a class="project-visual visual-rov" href="#project-subbots" aria-label="View Subbots project">
+              <div class="visual-label">UBC SUBBOTS <span>DESIGN TEAM</span></div>
+              <div class="rov-frame"><div class="rov-core"></div><div class="rov-arm arm-a"></div><div class="rov-arm arm-b"></div><div class="rov-prop prop-a"></div><div class="rov-prop prop-b"></div></div>
+              <span class="visual-index">03</span>
+            </a>
+            <div class="project-info"><div class="project-tags"><span>MECHANICAL DESIGN</span><span>CAD</span></div><h3>Subbots — Mechanical Design</h3><p>Contributing to a student engineering design team through CAD, prototyping, and collaborative problem-solving.</p><a class="arrow-link" href="#project-subbots">Explore project <span>↗</span></a></div>
+          </article>
+
+          <article class="project-card" data-category="biomechanics">
+            <a class="project-visual visual-opensim" href="#project-opensim" aria-label="View OpenSim cycling project">
+              <div class="visual-label">BIOMECHANICS <span>SIMULATION</span></div>
+              <svg class="leg-model" viewBox="0 0 360 250" aria-hidden="true"><path d="M142 35 L175 130 L230 205" fill="none" stroke="#e5e9df" stroke-width="17" stroke-linecap="round"/><path d="M142 35 L175 130 L230 205" fill="none" stroke="#6f988a" stroke-width="5" stroke-linecap="round"/><circle cx="175" cy="130" r="12" fill="#d49a78" stroke="#f4f1e9" stroke-width="3"/><path d="M230 205 L292 211" stroke="#e5e9df" stroke-width="11" stroke-linecap="round"/><path d="M142 35 L175 130 L230 205 L292 211" fill="none" stroke="#e5e9df" stroke-width="1.5" stroke-dasharray="3 5"/><path d="M175 130 A44 44 0 0 1 209 165" fill="none" stroke="#d49a78" stroke-width="2"/><text x="214" y="151" fill="#f4f1e9" font-size="11" font-family="monospace">θ</text></svg>
+              <span class="visual-index">04</span>
+            </a>
+            <div class="project-info"><div class="project-tags"><span>OPENSIM</span><span>MATLAB</span></div><h3>Cycling Biomechanics: Ankle Motion</h3><p>Investigating how restricting ankle motion influences hip and knee mechanics using musculoskeletal simulation.</p><a class="arrow-link" href="#project-opensim">Explore project <span>↗</span></a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="project-details">
+        <article class="detail-row" id="project-capstone">
+          <div class="detail-number">PROJECT 01 <span> / WEARABLE ULTRASOUND</span></div>
+          <div class="detail-content"><p class="eyebrow">CAPSTONE · UBC BIOMEDICAL ENGINEERING</p><h2>Making tendon behaviour measurable in motion.</h2><p class="detail-lead">A wearable ultrasound concept for monitoring Achilles tendon health during dynamic activity.</p><div class="detail-columns"><div><h4>THE CHALLENGE</h4><p>Translate ultrasound sensing into a wearable system capable of supporting tendon monitoring during movement.</p></div><div><h4>ENGINEERING FOCUS</h4><p>Wearable integration, acoustic coupling, experimental testing, and signal-processing considerations.</p></div><div><h4>MY CONTRIBUTION</h4><p class="todo">Add your specific design, testing, analysis, and implementation responsibilities here.</p></div></div><div class="detail-footer"><span>TOOLS TO CONFIRM</span><span>CAD · PROTOTYPING · ULTRASOUND · DATA ANALYSIS</span></div></div>
+        </article>
+        <article class="detail-row" id="project-chair">
+          <div class="detail-number">PROJECT 02 <span> / ADAPTIVE SEATING</span></div>
+          <div class="detail-content"><p class="eyebrow">STUDY ABROAD · TU DELFT</p><h2>Designing around changing human needs.</h2><p class="detail-lead">An adaptive pressure-redistributing chair concept developed as part of a design project at TU Delft.</p><div class="detail-columns"><div><h4>THE CHALLENGE</h4><p>Explore how an adaptive seating system could respond to pressure distribution and improve user comfort.</p></div><div><h4>ENGINEERING FOCUS</h4><p>Concept development, physical product design, and evaluating the relationship between mechanism and user experience.</p></div><div><h4>MY CONTRIBUTION</h4><p class="todo">Add your exact role, design decisions, CAD work, and prototype/testing contributions.</p></div></div><div class="detail-footer"><span>TOOLS TO CONFIRM</span><span>CAD · CONCEPT DEVELOPMENT · PROTOTYPING</span></div></div>
+        </article>
+        <article class="detail-row" id="project-subbots">
+          <div class="detail-number">PROJECT 03 <span> / DESIGN TEAM</span></div>
+          <div class="detail-content"><p class="eyebrow">UBC SUBBOTS · STUDENT DESIGN TEAM</p><h2>Building, testing, and improving as a team.</h2><p class="detail-lead">Mechanical design-team experience involving collaborative engineering and iterative development.</p><div class="detail-columns"><div><h4>THE CHALLENGE</h4><p>Contribute to the design and development of a complex student-built engineering system.</p></div><div><h4>ENGINEERING FOCUS</h4><p>Mechanical design, CAD modelling, prototyping, and multidisciplinary collaboration.</p></div><div><h4>MY CONTRIBUTION</h4><p class="todo">Add the specific components you designed, tools used, and what changed because of your work.</p></div></div><div class="detail-footer"><span>TOOLS</span><span>SOLIDWORKS · ONSHAPE · PROTOTYPING</span></div></div>
+        </article>
+        <article class="detail-row" id="project-opensim">
+          <div class="detail-number">PROJECT 04 <span> / COMPUTATIONAL BIOMECHANICS</span></div>
+          <div class="detail-content"><p class="eyebrow">BIOMECHANICS · OPENSIM 4.5</p><h2>Exploring the mechanics of restricted ankle motion.</h2><p class="detail-lead">A cycling biomechanics project investigating the effect of locking ankle motion on hip and knee kinematics and forces.</p><div class="detail-columns"><div><h4>THE QUESTION</h4><p>How does changing the permitted ankle angle influence movement and loading at the hip and knee?</p></div><div><h4>METHOD</h4><p>Compared five fixed ankle-angle conditions: −20°, −10°, 0°, +10°, and +20°. Joint power was calculated using inverse dynamics and inverse kinematics outputs.</p></div><div><h4>MY CONTRIBUTION</h4><p class="todo">Add your exact modelling, processing, scripting, and interpretation responsibilities.</p></div></div>
+            <div class="interactive-demo">
+              <div class="demo-copy"><p class="eyebrow">INTERACTIVE EXPLORATION</p><h3>Change the ankle condition.</h3><p>This small interface demonstrates how a user can explore the five simulation conditions. The drawing is schematic; it does not represent measured project outcomes.</p><label for="angleSlider">Fixed ankle angle <strong id="angleValue">0°</strong></label><input id="angleSlider" type="range" min="0" max="4" step="1" value="2"><div class="angle-ticks"><span>−20°</span><span>−10°</span><span>0°</span><span>+10°</span><span>+20°</span></div></div>
+              <div class="demo-visual"><svg viewBox="0 0 320 220" role="img" aria-label="Schematic leg and foot angle illustration"><path d="M116 25 L150 125" stroke="#e6e8df" stroke-width="20" stroke-linecap="round"/><path d="M116 25 L150 125" stroke="#668d80" stroke-width="5" stroke-linecap="round"/><circle cx="150" cy="125" r="10" fill="#d49a78" stroke="#f4f1e9" stroke-width="3"/><g id="footGroup"><path d="M150 125 L228 155" stroke="#e6e8df" stroke-width="15" stroke-linecap="round"/><path d="M150 125 L228 155" stroke="#668d80" stroke-width="4" stroke-linecap="round"/></g><path d="M150 125 L242 125" stroke="#8ba99d" stroke-dasharray="4 5" stroke-width="1.5"/><path d="M150 125 A42 42 0 0 1 190 139" fill="none" stroke="#d49a78" stroke-width="2"/><text x="198" y="118" fill="#e8e9df" font-size="10" font-family="monospace">REFERENCE</text><text x="195" y="175" fill="#e8e9df" font-size="10" font-family="monospace" id="demoAngleText">0° CONDITION</text></svg><div class="demo-caption"><span>SCHEMATIC ONLY</span><span>OPENSIM 4.5 STUDY</span></div></div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="section approach-section" id="approach">
+        <div class="section-heading"><div><p class="eyebrow">02 / HOW I WORK</p><h2>From question to evidence.</h2></div><p class="section-note">I’m interested in the full engineering process: understanding a need, developing a solution, and testing whether it works.</p></div>
+        <div class="process-grid">
+          <div class="process-item"><span>01</span><div class="process-icon">⌕</div><h3>Understand</h3><p>Define the problem, users, constraints, and what success should look like.</p></div>
+          <div class="process-item"><span>02</span><div class="process-icon">⌘</div><h3>Design</h3><p>Explore concepts and translate requirements into practical engineering decisions.</p></div>
+          <div class="process-item"><span>03</span><div class="process-icon">◫</div><h3>Build & test</h3><p>Prototype, measure, troubleshoot, and use evidence to guide improvements.</p></div>
+          <div class="process-item"><span>04</span><div class="process-icon">↗</div><h3>Communicate</h3><p>Make technical work understandable through clear visuals, data, and documentation.</p></div>
+        </div>
+      </section>
+
+      <section class="toolbox-section" id="toolbox">
+        <div class="section toolbox-inner">
+          <div><p class="eyebrow">03 / TOOLBOX</p><h2>Tools I use<br><em>to make things happen.</em></h2><p class="toolbox-intro">A growing toolkit across mechanical design, biomechanics, analysis, and development.</p></div>
+          <div class="skill-groups">
+            <div class="skill-group"><h3>DESIGN & ENGINEERING</h3><div class="skill-list"><span>SolidWorks</span><span>Onshape</span><span>Prototyping</span><span>Mechanical design</span></div></div>
+            <div class="skill-group"><h3>ANALYSIS & SIMULATION</h3><div class="skill-list"><span>MATLAB</span><span>OpenSim 4.5</span><span>Data processing</span><span>Biomechanics</span></div></div>
+            <div class="skill-group"><h3>DEVELOPMENT</h3><div class="skill-list"><span>Python</span><span>HTML / CSS / JavaScript</span><span>Git / GitHub — learning</span></div><p class="skill-note">Only list tools and proficiency levels you can confidently discuss in an interview. Update this section as your skills develop.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section">
+        <div class="about-mark">S<span>.</span></div>
+        <div class="about-copy"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious about how things work — and how they can work better.</h2><p>I'm studying Biomedical Engineering at the University of British Columbia, with interests spanning biomechanics, medical technology, and mechanical product development. I'm especially drawn to projects where engineering decisions have a tangible impact on how people move, interact, or experience a product.</p><p class="todo">Add a short personal detail or motivation here to make the introduction sound unmistakably like you.</p></div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-inner"><p class="eyebrow">04 / CONTACT</p><h2>Have a project<br>or opportunity in mind?</h2><p>I'm interested in connecting with teams working across biomechanics, medical devices, and mechanical design.</p><a class="button button-light" href="mailto:ADD-YOUR-EMAIL@example.com">Email me <span>↗</span></a><p class="contact-reminder">Replace this email link with your preferred contact address before publishing.</p></div>
+        <div class="contact-side"><span>ENGINEERING PORTFOLIO</span><span>VANCOUVER, BC · CANADA</span><span>© 2026</span></div>
+      </section>
+    </main>
+    <footer><a class="wordmark" href="#home"><span class="mark">S.</span><span>BACK TO TOP ↑</span></a><span>DESIGNED & BUILT WITH CURIOSITY.</span></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
